@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Emberfall Duels — a card duel of four elements</title>
+<link rel="stylesheet" href="src/table.css">
+</head><body>
+<main id="table">
+  <header id="scorebar">
+    <div class="fighter" id="foe-box"><span class="name">🔥 Warden of Cinders</span><span class="hp" id="foe-hp">♥ 30</span><span class="wins" id="foe-wins"></span></div>
+    <div id="round-label">EMBERFALL DUELS</div>
+    <div class="fighter" id="you-box"><span class="name">You, the Ember Knight</span><span class="hp" id="you-hp">♥ 30</span><span class="wins" id="you-wins"></span></div>
+  </header>
+  <section id="foe-hand" class="hand foe"></section>
+  <section id="arena">
+    <div id="foe-play" class="slot"></div>
+    <div id="verdict">Choose a card to strike.</div>
+    <div id="you-play" class="slot"></div>
+  </section>
+  <section id="your-hand" class="hand you"></section>
+  <footer id="controls">
+    <span id="energy">⚡ Energy 3/3</span>
+    <span id="hint">Fire beats Leaf · Leaf beats Tide · Tide beats Fire · Stone breaks all ties. Higher power wins the clash; the loser takes the difference.</span>
+    <button id="draw-btn">Draw (1⚡)</button>
+  </footer>
+  <div id="overlay">
+    <h1>EMBERFALL<br>DUELS</h1>
+    <p class="tag">A card duel of four elements. Outplay the Warden of Cinders:<br>
+    win clashes, drain 30 hearts, take the ember crown.</p>
+    <p class="rules">🔥 Fire &gt; 🍃 Leaf &gt; 🌊 Tide &gt; 🔥 Fire &nbsp;·&nbsp; 🪨 Stone crushes every element but is rare.<br>
+    Same element: higher power wins. Loser of a clash loses hearts equal to the power gap (+2 if countered).</p>
+    <button id="start-btn">⚔ Begin the Duel</button>
+  </div>
+</main>
+<script type="module" src="src/duel.js"></script>
+</body></html>

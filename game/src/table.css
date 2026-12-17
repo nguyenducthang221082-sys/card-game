@@ -1,0 +1,41 @@
+*{box-sizing:border-box;margin:0;font-family:Georgia,'Times New Roman',serif}
+body{background:radial-gradient(ellipse at 50% 35%,#3a1f3f 0%,#1c1026 55%,#0d0714 100%);color:#f5e6c8;min-height:100vh;overflow:hidden}
+#table{max-width:1180px;margin:0 auto;padding:14px 20px;display:flex;flex-direction:column;gap:8px;height:100vh}
+#scorebar{display:flex;justify-content:space-between;align-items:center;background:rgba(0,0,0,.45);border:1px solid #c9962e;border-radius:14px;padding:10px 18px}
+.fighter{display:flex;gap:14px;align-items:center;font-size:19px}
+.fighter .name{font-weight:bold;letter-spacing:.5px}
+.hp{color:#ff7a7a;font-size:24px;font-weight:bold}
+.wins{color:#ffd76a;font-size:18px}
+#round-label{font-size:22px;letter-spacing:4px;color:#ffd76a;font-weight:bold}
+.hand{display:flex;justify-content:center;gap:12px;min-height:168px;align-items:center}
+.card{width:118px;height:164px;border-radius:14px;border:3px solid #c9962e;padding:10px;position:relative;cursor:pointer;transition:transform .18s,box-shadow .18s;box-shadow:0 8px 18px rgba(0,0,0,.55);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.card .icon{font-size:44px;text-align:center;margin-top:16px}
+.card .power{position:absolute;top:6px;left:10px;font-size:30px;font-weight:bold}
+.card .cost{position:absolute;top:8px;right:10px;font-size:17px;color:#ffe98a}
+.card .el{position:absolute;bottom:26px;width:100%;left:0;text-align:center;font-size:16px;letter-spacing:2px;font-weight:bold}
+.card .flavor{position:absolute;bottom:7px;width:100%;left:0;text-align:center;font-size:11px;font-style:italic;opacity:.9}
+.fire{background:linear-gradient(160deg,#e2543e,#8f1d12)}
+.leaf{background:linear-gradient(160deg,#4da653,#1e5c2a)}
+.tide{background:linear-gradient(160deg,#3e7fe2,#173a75)}
+.stone{background:linear-gradient(160deg,#8d8577,#453f35)}
+.you .card:hover{transform:translateY(-16px) scale(1.05);box-shadow:0 18px 30px rgba(255,190,60,.35)}
+.you .card.disabled{opacity:.45;cursor:not-allowed}
+.you .card.disabled:hover{transform:none}
+.foe .card{cursor:default;background:repeating-linear-gradient(45deg,#4a2a5e,#4a2a5e 10px,#38204a 10px,#38204a 20px);display:flex;align-items:center;justify-content:center;font-size:40px}
+#arena{display:flex;justify-content:center;align-items:center;gap:34px;min-height:190px}
+.slot{width:132px;height:184px;border:2px dashed rgba(255,215,106,.5);border-radius:16px;display:flex;align-items:center;justify-content:center}
+.slot .card{cursor:default;animation:slam .35s ease-out}
+@keyframes slam{0%{transform:scale(1.6) rotate(-6deg);opacity:0}100%{transform:scale(1) rotate(0);opacity:1}}
+#verdict{font-size:23px;text-align:center;max-width:380px;line-height:1.35;color:#ffe9b0;min-height:64px}
+#controls{display:flex;justify-content:space-between;align-items:center;gap:18px;background:rgba(0,0,0,.45);border:1px solid #c9962e;border-radius:14px;padding:10px 18px}
+#energy{font-size:20px;color:#ffe98a;font-weight:bold;white-space:nowrap}
+#hint{font-size:14px;opacity:.9;text-align:center}
+button{background:linear-gradient(180deg,#e8a93d,#b97817);color:#2a1602;border:none;border-radius:10px;padding:11px 22px;font-size:17px;font-weight:bold;cursor:pointer;white-space:nowrap}
+button:hover{filter:brightness(1.12)}
+button:disabled{opacity:.45;cursor:not-allowed}
+#overlay{position:fixed;inset:0;background:rgba(10,4,18,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;z-index:5}
+#overlay h1{font-size:84px;letter-spacing:8px;line-height:1.05;color:#ffd76a;text-shadow:0 0 34px rgba(255,140,40,.75)}
+#overlay .tag{font-size:21px;line-height:1.5}
+#overlay .rules{font-size:17px;line-height:1.6;background:rgba(255,255,255,.06);padding:14px 26px;border-radius:14px;border:1px solid #c9962e}
+#start-btn{font-size:24px;padding:16px 44px}
+.hidden{display:none!important}
